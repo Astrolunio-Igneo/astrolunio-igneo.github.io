@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.astrolunio_igneo.twa",
+        "sha256_cert_fingerprints": ["BE:85:24:4A:7C:BA:51:BC:1B:9E:62:48:4D:00:36:7E:97:03:AE:BA:31:C0:BF:74:0A:13:A9:CE:C6:40:E8:C2"]
+      }
+    }]
