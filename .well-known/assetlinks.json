@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.astrolunio_igneo.twa",
-        "sha256_cert_fingerprints": ["BE:85:24:4A:7C:BA:51:BC:1B:9E:62:48:4D:00:36:7E:97:03:AE:BA:31:C0:BF:74:0A:13:A9:CE:C6:40:E8:C2"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.astrolunio_igneo.twa",
+      "sha256_cert_fingerprints": [
+        "BE:85:24:4A:7C:BA:51:BC:1B:9E:62:48:4D:00:36:7E:97:03:AE:BA:31:C0:BF:74:0A:13:A9:CE:C6:40:E8:C2"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.astrolunio_igneo.codice",
+      "sha256_cert_fingerprints": [
+        "06:FA:78:CE:01:7C:CF:5D:81:58:FF:73:94:E9:23:B0:12:6A:F3:BF:8E:09:6D:BD:36:73:07:CD:CF:65:C2:97"
+      ]
+    }
+  }
+]
