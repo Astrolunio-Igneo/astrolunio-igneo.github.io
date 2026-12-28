@@ -22,5 +22,17 @@
         "06:FA:78:CE:01:7C:CF:5D:81:58:FF:73:94:E9:23:B0:12:6A:F3:BF:8E:09:6D:BD:36:73:07:CD:CF:65:C2:97"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.astrolunio_igneo.pipo",
+      "sha256_cert_fingerprints": [
+        "DC:54:0A:D3:71:99:A6:73:4E:B4:07:66:BF:AF:3F:2A:D4:4B:C2:7D:D4:37:54:98:26:E9:CC:67:AF:7B:AC:59"
+      ]
+    }
   }
 ]
