@@ -34,5 +34,17 @@
         "DC:54:0A:D3:71:99:A6:73:4E:B4:07:66:BF:AF:3F:2A:D4:4B:C2:7D:D4:37:54:98:26:E9:CC:67:AF:7B:AC:59"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.astrolunio_igneo.pom.island",
+      "sha256_cert_fingerprints": [
+        "FA:2A:3F:DE:21:D7:BA:60:32:F8:8B:87:07:4F:D7:48:B2:99:BC:3D:5D:72:BD:A2:F9:4D:71:F9:B5:A1:38:5A"
+      ]
+    }
   }
 ]
